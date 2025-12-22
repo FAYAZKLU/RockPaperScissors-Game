@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+h1 {
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+    text-align: center;
+}
+
+/* Choices section */
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+/* Individual choice */
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.choice:hover {
+    background-color: #081b31;
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(8, 27, 49, 0.6);
+}
+
+/* Click effect */
+.choice:active {
+    transform: scale(0.95);
+}
+
+/* Images */
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Scoreboard */
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+    gap: 7rem;
+}
+
+#user-score,
+#com-score {
+    font-size: 4rem;
+    text-align: center;
+}
+
+/* Message */
+.msg-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: white;
+    border-radius: 1rem;
+    font-size: 1.8rem;
+    padding: 1rem 2rem;
+    transition: all 0.3s ease;
+}
+
+/* Result effects */
+.win {
+    background-color: green !important;
+    box-shadow: 0 0 15px green;
+}
+
+.lose {
+    background-color: rgb(182, 17, 17) !important;
+    box-shadow: 0 0 15px rgb(182, 17, 17);
+}
+
+.draw {
+    background-color: #081b31 !important;
+    box-shadow: 0 0 15px #081b31;
+}
+
+.restart-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+#restart-btn {
+    background-color: #081b31;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#restart-btn:hover {
+    background-color: #0d2c52;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(8, 27, 49, 0.7);
+}
+
+#restart-btn:active {
+    transform: scale(0.95);
+}
